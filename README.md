@@ -407,20 +407,6 @@ See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for detailed development guidelin
 
 ---
 
-## 📄 License
-
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👤 Author
-
-**Boktiar Ahmed Bappy**
-- Email: entbappy73@gmail.com
-- GitHub: [@entbappy](https://github.com/entbappy)
-
----
-
 ## ⭐ Acknowledgments
 
 - OpenAI for GPT-4o API
@@ -429,24 +415,6 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 - HuggingFace for embedding models
 
 ---
-
-## 📞 Support
-
-For issues, questions, or suggestions, please:
-
-1. Check the [documentation](docs/)
-2. Search [existing issues](https://github.com/entbappy/End-to-End-Medical-Chatbot/issues)
-3. Open a [new issue](https://github.com/entbappy/End-to-End-Medical-Chatbot/issues/new)
-
----
-
-<div align="center">
-
-**Made with ❤️ for the healthcare community**
-
-⭐ If this project helps you, please consider giving it a star!
-
-</div>
 
 
 
